@@ -1,0 +1,5 @@
+# Full kernel workspace, toolchain and installer are distributed as Release assets.
+kernel419/
+*.tar.gz
+Kernel419-KPM-AnyKernel3.zip
+SHA256SUMS.txt
